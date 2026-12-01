@@ -14,8 +14,8 @@ hr{border:none;border-top:1px solid #b7c5d9;height:0;margin:4px 0;clear:both}
 .arcHead{text-align:center;margin:6px 0 10px}
 .siteLink{font-size:13pt;font-weight:bold;margin-bottom:2px}
 .siteLink a{text-decoration:none;color:inherit}
-.banner{border:1px solid #34345c;display:block;margin:0 auto}
-.nws .banner{border-color:#800000}
+.arcLogo{border:1px solid #34345c;display:block;margin:0 auto}
+.nws .arcLogo{border-color:#800000}
 .arcTitle{font:bold 24px Tahoma,Verdana,sans-serif;letter-spacing:-1px;color:#af0a0f;margin:8px 0 4px}
 .nws .arcTitle{color:#800000}
 .crumbs{font-size:7.5pt;color:#af0a0f}
@@ -55,11 +55,19 @@ table.stats{margin:10px auto;border-collapse:collapse}
 table.stats th{background:#98e;color:#fff;padding:3px 8px;text-align:left}
 table.stats td{padding:3px 8px;border-bottom:1px solid #b7c5d9}
 @media (max-width:640px){
- .banner{width:225px;height:75px}.arcTitle{font-size:18px}
+ .arcLogo{width:225px;height:75px}.arcTitle{font-size:18px}
  .op>.fileThumb img{width:auto;height:auto;max-width:125px}
  .postMessage{margin-right:10px}
 }
 .abbr{color:#707070}
 .backlink{font-size:7.5pt;margin-left:4px}
 .deadlink{color:#000080;text-decoration:line-through}
-.op:not(:has(.fileThumb))>.postMessage{margin-left:20px}
+.op:not(:has(.fileThumb))>.opBody{margin-left:20px}
+/* OP text and summary stay in a column next to the picture, like the other posts */
+.opBody{overflow:hidden}
+.opBody>.postMessage{margin-left:0}
+/* keep header links plain even if a browser extension tries to box them */
+.arcHead a,.crumbs a,.siteLink a{border:0!important;outline:0!important;box-shadow:none!important;background:none!important;padding:0!important;margin:0!important;float:none!important}
+.crumbs a,.siteLink a{display:inline!important}
+.arcHead>a.logoLink{display:inline-block!important;line-height:0}
+.arcLogo{outline:0!important;box-shadow:none!important}
