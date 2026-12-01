@@ -72,3 +72,11 @@ table.stats td{padding:3px 8px;border-bottom:1px solid #b7c5d9}
 .arcHead>a.logoLink{display:inline-block!important;line-height:0}
 .arcLogo{outline:0!important;box-shadow:none!important}
 .postertrip{color:#117743}
+.aboutLink{margin:6px 8px;font-size:10pt;font-weight:bold}
+.about{max-width:900px;margin:10px auto;padding:10px 14px;background:#d6daf0;border:1px solid #b7c5d9}
+.aboutPic{float:left;margin:0 20px 10px 0;border:1px solid #b7c5d9;max-width:40%;height:auto}
+.aboutText{overflow:hidden;font-size:11pt;line-height:1.4}
+.wallet{background:#eef2ff;border:1px solid #b7c5d9;padding:6px 8px;display:inline-block;max-width:100%}
+.wallet code{font-size:11pt;overflow-wrap:anywhere}
+.wallet button{margin-left:6px;font-size:9pt;cursor:pointer}
+@media (max-width:640px){.aboutPic{float:none;display:block;margin:0 auto 10px;max-width:70%}}
