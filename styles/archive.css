@@ -60,3 +60,6 @@ table.stats td{padding:3px 8px;border-bottom:1px solid #b7c5d9}
  .postMessage{margin-right:10px}
 }
 .abbr{color:#707070}
+.backlink{font-size:7.5pt;margin-left:4px}
+.deadlink{color:#000080;text-decoration:line-through}
+.op:not(:has(.fileThumb))>.postMessage{margin-left:20px}
