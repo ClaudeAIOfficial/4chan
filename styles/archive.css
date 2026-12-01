@@ -1,0 +1,61 @@
+/* Archive board/thread pages: Yotsuba B (worksafe, blue) and Yotsuba (NSFW, red) */
+*{box-sizing:content-box}
+body{margin:0;padding:0 0 10px;font:10pt arial,helvetica,sans-serif}
+body.ws{background:#eef2ff url(../images/fade-blue.png) top repeat-x;color:#000}
+body.nws{background:#ffe url(../images/fade.png) top repeat-x;color:#800000}
+a{color:#34345c}.nws a{color:#0000ee}
+a:hover{color:#dd0000}
+hr{border:none;border-top:1px solid #b7c5d9;height:0;margin:4px 0;clear:both}
+.nws hr{border-top-color:#d9bfb7}
+#boardNav{font-size:9pt;padding:2px 4px;color:#89a;text-align:left}
+#boardNav a{text-decoration:none}
+.nws #boardNav{color:#b86}
+.right{float:right}
+.arcHead{text-align:center;margin:6px 0 10px}
+.siteLink{font-size:13pt;font-weight:bold;margin-bottom:2px}
+.siteLink a{text-decoration:none;color:inherit}
+.banner{border:1px solid #34345c;display:block;margin:0 auto}
+.nws .banner{border-color:#800000}
+.arcTitle{font:bold 24px Tahoma,Verdana,sans-serif;letter-spacing:-1px;color:#af0a0f;margin:8px 0 4px}
+.nws .arcTitle{color:#800000}
+.crumbs{font-size:7.5pt;color:#af0a0f}
+.crumbs a{color:#af0a0f;text-decoration:none}
+.thread{margin:0;clear:both;text-align:left}
+.post.op{display:block;margin:4px 0}
+.fileText{font-size:9pt;margin:0 0 2px}
+.fileThumb img{border:none;display:block}
+.op>.fileThumb{float:left;margin:3px 20px 5px 14px}
+.reply .fileThumb{float:left;margin:2px 14px 4px 14px}
+.postInfo{margin:0}
+.name{color:#117743;font-weight:bold}
+.subject{color:#0f0c5d;font-weight:bold}
+.nws .subject{color:#cc1105}
+.sticky{color:#af0a0f;font-weight:bold}
+.postNum{text-decoration:none;color:inherit}
+.postMessage{margin:13px 40px 13px 40px;line-height:1.25;overflow-wrap:anywhere}
+.op>.postMessage{margin-left:0}
+.summary{color:#707070;margin:4px 0}
+.replyContainer{display:flex;margin:4px 0}
+.op~.replyContainer{margin-left:0}
+.sideArrows{color:#b7c5d9;margin:0 2px;flex:none}
+.nws .sideArrows{color:#e0bfb7}
+.reply{background:#d6daf0;border:1px solid #b7c5d9;border-left:none;border-top:none;padding:2px 4px 2px 2px;display:table;max-width:calc(100vw - 60px)}
+.nws .reply{background:#f0e0d6;border-color:#d9bfb7}
+.reply .postMessage{margin:6px 30px 8px 14px}
+.reply:target{background:#d6bad0}.nws .reply:target{background:#f0c0b0}
+.reply::after{content:"";display:block;clear:both}
+.clear{clear:both}
+.quote{color:#789922}
+a.quotelink{color:#d00;text-decoration:underline}
+.nws a.quotelink{color:#000080}
+.pager,.tlinks{margin:6px 8px;font-size:10pt;text-align:left}
+.footer{text-align:center;font-size:9pt;margin-top:10px}
+.statline{text-align:center}
+table.stats{margin:10px auto;border-collapse:collapse}
+table.stats th{background:#98e;color:#fff;padding:3px 8px;text-align:left}
+table.stats td{padding:3px 8px;border-bottom:1px solid #b7c5d9}
+@media (max-width:640px){
+ .banner{width:225px;height:75px}.arcTitle{font-size:18px}
+ .op>.fileThumb img{width:auto;height:auto;max-width:125px}
+ .postMessage{margin-right:10px}
+}
