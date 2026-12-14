@@ -6,11 +6,5 @@
       "destination": "/pages/an/thread/9001234/skrunk",
       "permanent": true
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/pages/an/thread/9001234/skrunk",
-      "destination": "/pages/an/thread/9001234/bungus.html"
-    }
   ]
 }
